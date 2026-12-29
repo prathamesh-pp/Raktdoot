@@ -1,0 +1,31 @@
+﻿# Dependencies and generated output
+node_modules/
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*service-account*.json
+*serviceAccount*.json
+*credentials*.json
+
+# Firebase and tool logs
+firebase-debug.log
+firebase-debug.*.log
+ui-debug.log
+*.log
+
+# Local caches and OS files
+.cache/
+.DS_Store
+Thumbs.db
